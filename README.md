@@ -2,7 +2,9 @@
 
 Predicts whether a change in a cancer gene is likely to be harmful.
 
-**[See it in motion on the project page](https://harris-py.github.io/projects/oncovariant.html)**
+[![OncoVariant AI front page](images/cover.webp)](https://harris-py.github.io/projects/oncovariant.html)
+
+**[See it on my website](https://harris-py.github.io/projects/oncovariant.html)**
 
 ![Animated results from the project: every model scored on the same test variants](images/post-onco-compare.webp)
 
